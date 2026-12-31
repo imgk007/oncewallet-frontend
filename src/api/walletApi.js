@@ -1,4 +1,4 @@
-const BASE = 'http://localhost:8080/wallets';
+const BASE = import.meta.env.VITE_API_BASE_URL;
 
 async function request(url, options = {}) {
   const res = await fetch(url, options);
